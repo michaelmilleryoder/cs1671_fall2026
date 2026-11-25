@@ -253,7 +253,7 @@ Fall 2026
         <tr>
             <td>29</td>
             <td>12-10 Th<br/>2-3:50p</td>
-            <td><strong>Project presentations</strong></td>
+            <td><strong><a href="https://pitt-my.sharepoint.com/:p:/g/personal/mmyoder_pitt_edu/IQBp-qALpODtTZMaKhcpDPnEAY5Z4FSUdqR8NFBNby300fk?e=ojViHq">Project presentations</a></strong></td>
             <td></td>
             <td><strong>Project report due 12-08</strong></td>
         </tr>

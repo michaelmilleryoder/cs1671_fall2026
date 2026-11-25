@@ -2,7 +2,7 @@
 title: "Project"
 ---
 
-*Last revised 2026-10-22.*
+*Last revised 2026-11-25.*
 
 A major component of this course is a hands-on final project guided by students' own interests. In this project, students will demonstrate an ability to build and evaluate an NLP system that takes in language data and automatically produces some sort of output.
 
@@ -162,8 +162,8 @@ This report will be in the ACL format found [here](https://github.com/acl-org/ac
 1. **Abstract.** A brief overview of your entire project, including what approaches you took on which datasets and any findings.
 2. **Introduction**. Include motivation for the project and examples of input and output. Detail the approaches you take and summarize your final results.
 3. **Data**. Please provide the size of the dataset and an explanation of what each datapoint (input passed to the system) is.
-4. **Methods**. Describe methods used for your baseline and LLM systems. Please clearly specify which techniques are novel/your own versus methods directly or indirectly from prior work (which is also fine). For LLM approaches, provide what exact prompt template was used for LLM approaches (in an appendix if needed for space), how examples were selected for few-shot prompting if used, as well as exact LLM model names.
-5. **Results and evaluation**. In addition to a quantitative evaluation, include examples of input and output (predicted output from your system as well as the correct "gold" output, if applicable). For at least one of your systems, include an error analysis with how many instances of different types of errors your system has (false positive, false negatives, etc), as well as examples of errors and any themes observed. If you are doing a text classification task, provide an interpretation of features from a simple model like logistic regression.
+4. **Methods**. Describe methods used for your baseline and LLM systems. For LLM approaches, provide what exact prompt template was used for LLM approaches (in an appendix if needed for space), exact LLM model names, how invalid responses were handled (if applicable), and how examples were selected for few-shot prompting (if used). If you are only able to pass a sample of your data to LLMs due to time constraints, please discuss with the instructor beforehand.
+5. **Results and evaluation**. Include a table of results with a row for each system's performance on an equal or comparable test set, if applicable. In addition to this quantitative evaluation, include examples of input and output (predicted output from your system as well as the correct "gold" output, if applicable). For at least one of your systems, include an error analysis with how many instances of different types of errors your system has (false positive, false negatives, etc), as well as examples of errors and any themes observed. If you are doing a text classification task, provide an interpretation of features from a simple model like logistic regression.
 6. **Discussion**. Please discuss the significance of the results that you see and any other comments about what these results indicate to you.
 9. **Future work**. This is a good place to describe things you thought about but never had time to complete! You can also refer back to themes of errors you found in your error analysis and how they might be addressed.
 7. **Limitations** (doesn't count toward page limit)
@@ -200,10 +200,10 @@ Here is the rubric that will be used in grading:
 
 
 ## Final presentation
-*In class, date and time TBD*.  
+*In class, 12-10, 2-3:50p*.  
 Groups will present their finished work to the group, with Q&A and feedback opportunities from students. Please prepare a maximum 7-minute presentation. 
-A shared PowerPoint presentation will be provided to add your group's slides to.
-<!--Add your slides to this [shared PowerPoint presentation](https://pitt-my.sharepoint.com/:p:/g/personal/mmyoder_pitt_edu/EdWBs5h0nvRDrqPWUMMPCzgB4c3HkyySL47wUw1DY0y2bw?e=T0kmWQ).-->
+<!--A shared PowerPoint presentation will be provided to add your group's slides to.-->
+Add your slides to this [shared PowerPoint presentation](https://pitt-my.sharepoint.com/:p:/g/personal/mmyoder_pitt_edu/IQBp-qALpODtTZMaKhcpDPnEAY5Z4FSUdqR8NFBNby300fk?e=ojViHq).
 Cover at least these key points:
 
 1. Project motivation (briefly)
