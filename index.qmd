@@ -25,7 +25,7 @@ Fall 2026
 
 
 # Schedule
-*Subject to change. Last revised 2026-11-13. All due dates are at 11:59pm ET except when indicated.*
+*Subject to change. Last revised 2026-12-08. All due dates are at 11:59pm ET except when indicated.*
 
 <table class="schedule">
     <thead>
@@ -255,7 +255,7 @@ Fall 2026
             <td>12-10 Th<br/>2-3:50p</td>
             <td><strong><a href="https://pitt-my.sharepoint.com/:p:/g/personal/mmyoder_pitt_edu/IQBp-qALpODtTZMaKhcpDPnEAY5Z4FSUdqR8NFBNby300fk?e=ojViHq">Project presentations</a></strong></td>
             <td></td>
-            <td><strong>Project report due 12-08</strong></td>
+            <td><strong>Project report due 12-09</strong></td>
         </tr>
     </tbody>
 </table>
